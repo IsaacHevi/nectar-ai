@@ -85,7 +85,7 @@ function mockScanCounts(): ScanRun["counts"] {
 }
 
 // ------------------------------------------------------------------ real mode
-async function request<T>(path: string, init?: RequestInit, nullOn404 = false): Promise<T> {
+async function request<T>(path: string, init?: RequestInit, nullOn404 = false, jsonOnStatus: number[] = []): Promise<T> {
   let res: Response;
   try {
     res = await fetch(`${API_URL}${path}`, {
@@ -97,7 +97,7 @@ async function request<T>(path: string, init?: RequestInit, nullOn404 = false): 
     throw new Error(`Cannot reach the API at ${API_URL}. Is the backend running?`);
   }
   if (nullOn404 && res.status === 404) return null as T;
-  if (!res.ok) throw new Error(`The API returned an error (${res.status}) for ${path}.`);
+  if (!res.ok && !jsonOnStatus.includes(res.status)) throw new Error(`The API returned an error (${res.status}) for ${path}.`);
   return (await res.json()) as T;
 }
 
@@ -155,7 +155,7 @@ export async function startScan(): Promise<ScanRun> {
     }, 4000);
     return clone(run);
   }
-  return request<ScanRun>("/api/scans", { method: "POST" });
+  return request<ScanRun>("/api/scans", { method: "POST" }, false, [409]);
 }
 
 export async function getLatestScan(): Promise<ScanRun | null> {
