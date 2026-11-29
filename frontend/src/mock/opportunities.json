@@ -1,0 +1,1534 @@
+[
+  {
+    "id": "00000000-0000-4000-8000-000000000001",
+    "source_id": "hackernews",
+    "source_item_id": "1000001",
+    "source_url": "https://news.ycombinator.com/item?id=1000001",
+    "title": "Senior Backend Engineer",
+    "organization": "Acme",
+    "description_text": "Acme | Senior Backend Engineer | REMOTE (Worldwide) | $60-80/hr | Python, Postgres\n\nWe are a small payments team looking for a senior backend contractor for a six month engagement. You will own our FastAPI services and Postgres schema. We hire anywhere in the world and pay by invoice in USD. Send a short note and a link to your work to jobs@acme.example.",
+    "source_excerpt": "We are a small payments team looking for a senior backend contractor for a six month engag...",
+    "posted_at": "2026-11-29T07:00:00Z",
+    "discovered_at": "2026-11-29T07:40:00Z",
+    "last_seen_at": "2026-11-29T07:40:00Z",
+    "last_checked_at": "2026-11-29T07:40:00Z",
+    "application_deadline": null,
+    "work_type": "contract",
+    "payment_status": "paid",
+    "budget_min": "60",
+    "budget_max": "80",
+    "budget_currency": "USD",
+    "location_text": "REMOTE (Worldwide)",
+    "remote_status": "remote",
+    "eligible_countries": [
+      "Worldwide"
+    ],
+    "excluded_countries": null,
+    "ghana_eligibility": "yes",
+    "skills": [
+      "Python",
+      "PostgreSQL",
+      "FastAPI"
+    ],
+    "seniority": "senior",
+    "application_method": "email",
+    "application_url": "mailto:jobs@acme.example",
+    "hard_filter_result": "pass",
+    "filter_results": [
+      {
+        "filter_name": "paid",
+        "outcome": "pass",
+        "reason": "States a rate of $60-80/hr",
+        "evidence": []
+      },
+      {
+        "filter_name": "remote",
+        "outcome": "pass",
+        "reason": "Remote role",
+        "evidence": []
+      },
+      {
+        "filter_name": "ghana",
+        "outcome": "pass",
+        "reason": "Worldwide or no country restriction",
+        "evidence": []
+      },
+      {
+        "filter_name": "freshness",
+        "outcome": "pass",
+        "reason": "Posted 5h ago, within the 72h window",
+        "evidence": []
+      },
+      {
+        "filter_name": "relevance",
+        "outcome": "pass",
+        "reason": "Matches skills: Python, PostgreSQL, FastAPI",
+        "evidence": []
+      },
+      {
+        "filter_name": "pay_to_apply",
+        "outcome": "pass",
+        "reason": "No application fee mentioned",
+        "evidence": []
+      },
+      {
+        "filter_name": "open_status",
+        "outcome": "pass",
+        "reason": "No sign the role is closed",
+        "evidence": []
+      }
+    ],
+    "ai": {
+      "state": "done",
+      "summary": "Senior Backend Engineer at Acme. Worldwide hiring, paid in USD.",
+      "work_type": "contract",
+      "payment_status": "paid",
+      "budget_min": "60",
+      "budget_max": "80",
+      "budget_currency": "USD",
+      "remote_status": "remote",
+      "ghana_eligibility": "yes",
+      "skills": [
+        "Python",
+        "PostgreSQL",
+        "FastAPI"
+      ],
+      "matched_skills": [
+        "Python",
+        "PostgreSQL",
+        "FastAPI"
+      ],
+      "missing_requirements": [],
+      "application_method": "email",
+      "application_url": "mailto:jobs@acme.example",
+      "organization": "Acme",
+      "fit_score": 88,
+      "confidence": 0.9,
+      "risk_flags": [],
+      "evidence": [
+        {
+          "claim": "Worldwide hiring, paid in USD",
+          "quote": "We hire anywhere in the world and pay by invoice in USD",
+          "field": "description"
+        }
+      ],
+      "recommendation": "apply",
+      "reason": "Worldwide hiring, paid in USD.",
+      "model_name": "mock-model",
+      "prompt_version": "v1",
+      "evaluated_at": "2026-11-29T07:45:00Z"
+    },
+    "score": {
+      "skill_match": 28,
+      "work_type": 13,
+      "eligibility_clarity": 15,
+      "payment_clarity": 14,
+      "freshness": 8,
+      "seniority_fit": 7,
+      "application_route": 3
+    },
+    "bucket": "strong",
+    "content_hash": "9d96f02f0b163ce0ece7459490b96f6789a1f37739287dd7c53fdd59ddc6dff2",
+    "status": "new",
+    "created_at": "2026-11-29T07:40:00Z",
+    "updated_at": "2026-11-29T07:40:00Z"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000002",
+    "source_id": "hackernews",
+    "source_item_id": "1000002",
+    "source_url": "https://news.ycombinator.com/item?id=1000002",
+    "title": "Full-stack TypeScript Contractor",
+    "organization": "Lumen Labs",
+    "description_text": "Lumen Labs | Full-stack TypeScript Contractor | REMOTE (Worldwide) | $5000-7000/month | TypeScript, Next.js, Node\n\nLumen Labs builds analytics dashboards for logistics teams. We need a contractor for a three month dashboard rebuild in Next.js with a Node API. Remote, any timezone with four hours of overlap with UTC. Apply with a portfolio link.",
+    "source_excerpt": "Lumen Labs builds analytics dashboards for logistics teams. We need a contractor for a thr...",
+    "posted_at": "2026-11-29T03:00:00Z",
+    "discovered_at": "2026-11-29T03:40:00Z",
+    "last_seen_at": "2026-11-29T03:40:00Z",
+    "last_checked_at": "2026-11-29T03:40:00Z",
+    "application_deadline": null,
+    "work_type": "contract",
+    "payment_status": "paid",
+    "budget_min": "5000",
+    "budget_max": "7000",
+    "budget_currency": "USD",
+    "location_text": "REMOTE (Worldwide)",
+    "remote_status": "remote",
+    "eligible_countries": [
+      "Worldwide"
+    ],
+    "excluded_countries": null,
+    "ghana_eligibility": "yes",
+    "skills": [
+      "TypeScript",
+      "Next.js",
+      "Node.js"
+    ],
+    "seniority": "mid-senior",
+    "application_method": "link",
+    "application_url": "https://lumenlabs.example/jobs/fullstack",
+    "hard_filter_result": "pass",
+    "filter_results": [
+      {
+        "filter_name": "paid",
+        "outcome": "pass",
+        "reason": "States a rate of $5000-7000/month",
+        "evidence": []
+      },
+      {
+        "filter_name": "remote",
+        "outcome": "pass",
+        "reason": "Remote role",
+        "evidence": []
+      },
+      {
+        "filter_name": "ghana",
+        "outcome": "pass",
+        "reason": "Worldwide or no country restriction",
+        "evidence": []
+      },
+      {
+        "filter_name": "freshness",
+        "outcome": "pass",
+        "reason": "Posted 9h ago, within the 72h window",
+        "evidence": []
+      },
+      {
+        "filter_name": "relevance",
+        "outcome": "pass",
+        "reason": "Matches skills: TypeScript, Next.js, Node.js",
+        "evidence": []
+      },
+      {
+        "filter_name": "pay_to_apply",
+        "outcome": "pass",
+        "reason": "No application fee mentioned",
+        "evidence": []
+      },
+      {
+        "filter_name": "open_status",
+        "outcome": "pass",
+        "reason": "No sign the role is closed",
+        "evidence": []
+      }
+    ],
+    "ai": {
+      "state": "done",
+      "summary": "Full-stack TypeScript Contractor at Lumen Labs. Remote with UTC overlap, no country limits.",
+      "work_type": "contract",
+      "payment_status": "paid",
+      "budget_min": "5000",
+      "budget_max": "7000",
+      "budget_currency": "USD",
+      "remote_status": "remote",
+      "ghana_eligibility": "yes",
+      "skills": [
+        "TypeScript",
+        "Next.js",
+        "Node.js"
+      ],
+      "matched_skills": [
+        "TypeScript",
+        "Next.js",
+        "Node.js"
+      ],
+      "missing_requirements": [],
+      "application_method": "link",
+      "application_url": "https://lumenlabs.example/jobs/fullstack",
+      "organization": "Lumen Labs",
+      "fit_score": 84,
+      "confidence": 0.9,
+      "risk_flags": [],
+      "evidence": [
+        {
+          "claim": "Remote with UTC overlap, no country limits",
+          "quote": "Remote, any timezone with four hours of overlap with UTC",
+          "field": "description"
+        }
+      ],
+      "recommendation": "apply",
+      "reason": "Remote with UTC overlap, no country limits.",
+      "model_name": "mock-model",
+      "prompt_version": "v1",
+      "evaluated_at": "2026-11-29T03:45:00Z"
+    },
+    "score": {
+      "skill_match": 26,
+      "work_type": 12,
+      "eligibility_clarity": 13,
+      "payment_clarity": 15,
+      "freshness": 9,
+      "seniority_fit": 6,
+      "application_route": 3
+    },
+    "bucket": "strong",
+    "content_hash": "2b07da7b2c42ca2b899025ecd92f38f8df6f0658cfcaa2babae42f705a5ca729",
+    "status": "reviewing",
+    "created_at": "2026-11-29T03:40:00Z",
+    "updated_at": "2026-11-29T03:40:00Z"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000003",
+    "source_id": "hackernews",
+    "source_item_id": "1000003",
+    "source_url": "https://news.ycombinator.com/item?id=1000003",
+    "title": "LLM Integration Engineer (Freelance)",
+    "organization": "Northwind AI",
+    "description_text": "Northwind AI | LLM Integration Engineer (Freelance) | REMOTE (Worldwide) | EUR 70-90/hr | Python, LLM APIs, agents\n\nNorthwind AI helps support teams automate ticket triage. We need a freelancer to build agent workflows on top of hosted LLM APIs and wire them into our FastAPI backend. Fully remote. Paid in euros through Wise.",
+    "source_excerpt": "Northwind AI helps support teams automate ticket triage. We need a freelancer to build age...",
+    "posted_at": "2026-11-28T22:00:00Z",
+    "discovered_at": "2026-11-28T22:40:00Z",
+    "last_seen_at": "2026-11-28T22:40:00Z",
+    "last_checked_at": "2026-11-28T22:40:00Z",
+    "application_deadline": null,
+    "work_type": "freelance",
+    "payment_status": "paid",
+    "budget_min": "70",
+    "budget_max": "90",
+    "budget_currency": "EUR",
+    "location_text": "REMOTE (Worldwide)",
+    "remote_status": "remote",
+    "eligible_countries": [
+      "Worldwide"
+    ],
+    "excluded_countries": null,
+    "ghana_eligibility": "yes",
+    "skills": [
+      "Python",
+      "LLM integrations",
+      "AI agents",
+      "FastAPI"
+    ],
+    "seniority": "senior",
+    "application_method": "link",
+    "application_url": "https://northwind.example/apply",
+    "hard_filter_result": "pass",
+    "filter_results": [
+      {
+        "filter_name": "paid",
+        "outcome": "pass",
+        "reason": "States a rate of EUR 70-90/hr",
+        "evidence": []
+      },
+      {
+        "filter_name": "remote",
+        "outcome": "pass",
+        "reason": "Remote role",
+        "evidence": []
+      },
+      {
+        "filter_name": "ghana",
+        "outcome": "pass",
+        "reason": "Worldwide or no country restriction",
+        "evidence": []
+      },
+      {
+        "filter_name": "freshness",
+        "outcome": "pass",
+        "reason": "Posted 14h ago, within the 72h window",
+        "evidence": []
+      },
+      {
+        "filter_name": "relevance",
+        "outcome": "pass",
+        "reason": "Matches skills: Python, LLM integrations, AI agents, FastAPI",
+        "evidence": []
+      },
+      {
+        "filter_name": "pay_to_apply",
+        "outcome": "pass",
+        "reason": "No application fee mentioned",
+        "evidence": []
+      },
+      {
+        "filter_name": "open_status",
+        "outcome": "pass",
+        "reason": "No sign the role is closed",
+        "evidence": []
+      }
+    ],
+    "ai": {
+      "state": "done",
+      "summary": "LLM Integration Engineer (Freelance) at Northwind AI. Fully remote, paid in EUR (not converted).",
+      "work_type": "freelance",
+      "payment_status": "paid",
+      "budget_min": "70",
+      "budget_max": "90",
+      "budget_currency": "EUR",
+      "remote_status": "remote",
+      "ghana_eligibility": "yes",
+      "skills": [
+        "Python",
+        "LLM integrations",
+        "AI agents",
+        "FastAPI"
+      ],
+      "matched_skills": [
+        "Python",
+        "LLM integrations",
+        "AI agents",
+        "FastAPI"
+      ],
+      "missing_requirements": [],
+      "application_method": "link",
+      "application_url": "https://northwind.example/apply",
+      "organization": "Northwind AI",
+      "fit_score": 82,
+      "confidence": 0.9,
+      "risk_flags": [],
+      "evidence": [
+        {
+          "claim": "Fully remote, paid in EUR (not converted)",
+          "quote": "Fully remote. Paid in euros through Wise",
+          "field": "description"
+        }
+      ],
+      "recommendation": "apply",
+      "reason": "Fully remote, paid in EUR (not converted).",
+      "model_name": "mock-model",
+      "prompt_version": "v1",
+      "evaluated_at": "2026-11-28T22:45:00Z"
+    },
+    "score": {
+      "skill_match": 27,
+      "work_type": 10,
+      "eligibility_clarity": 15,
+      "payment_clarity": 13,
+      "freshness": 7,
+      "seniority_fit": 7,
+      "application_route": 3
+    },
+    "bucket": "strong",
+    "content_hash": "81488e3ed8358b2e59f3f352f1a49815b1dcaed2536cc48fd58e707f98b79e03",
+    "status": "new",
+    "created_at": "2026-11-28T22:40:00Z",
+    "updated_at": "2026-11-28T22:40:00Z"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000004",
+    "source_id": "hackernews",
+    "source_item_id": "1000004",
+    "source_url": "https://news.ycombinator.com/item?id=1000004",
+    "title": "React Developer (Part-time)",
+    "organization": "Basil Health",
+    "description_text": "Basil Health | React Developer (Part-time) | REMOTE | $40-55/hr | React, TypeScript\n\nBasil Health is building a patient scheduling app. We want a part-time React developer, about 20 hours a week. Remote. Please tell us where you are based when you apply.",
+    "source_excerpt": "Basil Health is building a patient scheduling app. We want a part-time React developer, ab...",
+    "posted_at": "2026-11-28T16:00:00Z",
+    "discovered_at": "2026-11-28T16:40:00Z",
+    "last_seen_at": "2026-11-28T16:40:00Z",
+    "last_checked_at": "2026-11-28T16:40:00Z",
+    "application_deadline": null,
+    "work_type": "part_time",
+    "payment_status": "paid",
+    "budget_min": "40",
+    "budget_max": "55",
+    "budget_currency": "USD",
+    "location_text": "REMOTE",
+    "remote_status": "remote",
+    "eligible_countries": null,
+    "excluded_countries": null,
+    "ghana_eligibility": "unknown",
+    "skills": [
+      "React",
+      "TypeScript"
+    ],
+    "seniority": "mid",
+    "application_method": "link",
+    "application_url": "https://basil.example/careers/react",
+    "hard_filter_result": "review",
+    "filter_results": [
+      {
+        "filter_name": "paid",
+        "outcome": "pass",
+        "reason": "States a rate of $40-55/hr",
+        "evidence": []
+      },
+      {
+        "filter_name": "remote",
+        "outcome": "pass",
+        "reason": "Remote role",
+        "evidence": []
+      },
+      {
+        "filter_name": "ghana",
+        "outcome": "unknown",
+        "reason": "The post does not say which countries are eligible",
+        "evidence": []
+      },
+      {
+        "filter_name": "freshness",
+        "outcome": "pass",
+        "reason": "Posted 20h ago, within the 72h window",
+        "evidence": []
+      },
+      {
+        "filter_name": "relevance",
+        "outcome": "pass",
+        "reason": "Matches skills: React, TypeScript",
+        "evidence": []
+      },
+      {
+        "filter_name": "pay_to_apply",
+        "outcome": "pass",
+        "reason": "No application fee mentioned",
+        "evidence": []
+      },
+      {
+        "filter_name": "open_status",
+        "outcome": "pass",
+        "reason": "No sign the role is closed",
+        "evidence": []
+      }
+    ],
+    "ai": {
+      "state": "done",
+      "summary": "React Developer (Part-time) at Basil Health. Rate is clear but eligible countries are not stated.",
+      "work_type": "part_time",
+      "payment_status": "paid",
+      "budget_min": "40",
+      "budget_max": "55",
+      "budget_currency": "USD",
+      "remote_status": "remote",
+      "ghana_eligibility": "unknown",
+      "skills": [
+        "React",
+        "TypeScript"
+      ],
+      "matched_skills": [
+        "React",
+        "TypeScript"
+      ],
+      "missing_requirements": [],
+      "application_method": "link",
+      "application_url": "https://basil.example/careers/react",
+      "organization": "Basil Health",
+      "fit_score": 72,
+      "confidence": 0.6,
+      "risk_flags": [
+        "Eligibility unclear"
+      ],
+      "evidence": [
+        {
+          "claim": "Rate is clear but eligible countries are not stated",
+          "quote": "Please tell us where you are based when you apply",
+          "field": "description"
+        }
+      ],
+      "recommendation": "review",
+      "reason": "Rate is clear but eligible countries are not stated.",
+      "model_name": "mock-model",
+      "prompt_version": "v1",
+      "evaluated_at": "2026-11-28T16:45:00Z"
+    },
+    "score": {
+      "skill_match": 22,
+      "work_type": 9,
+      "eligibility_clarity": 6,
+      "payment_clarity": 12,
+      "freshness": 8,
+      "seniority_fit": 10,
+      "application_route": 5
+    },
+    "bucket": "possible",
+    "content_hash": "04556ea5c27bc914fd4480787ad69abb51256f583b54973b82a03c2b783bbec3",
+    "status": "new",
+    "created_at": "2026-11-28T16:40:00Z",
+    "updated_at": "2026-11-28T16:40:00Z"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000005",
+    "source_id": "hackernews",
+    "source_item_id": "1000005",
+    "source_url": "https://news.ycombinator.com/item?id=1000005",
+    "title": "Python API Contractor",
+    "organization": "Orbit Payments",
+    "description_text": "Orbit Payments | Python API Contractor | REMOTE | Competitive | Python, FastAPI, Postgres\n\nOrbit Payments needs a contractor to extend our FastAPI billing service. Remote, open to candidates in most regions. Compensation is competitive and discussed after a first call.",
+    "source_excerpt": "Orbit Payments needs a contractor to extend our FastAPI billing service. Remote, open to c...",
+    "posted_at": "2026-11-28T10:00:00Z",
+    "discovered_at": "2026-11-28T10:40:00Z",
+    "last_seen_at": "2026-11-28T10:40:00Z",
+    "last_checked_at": "2026-11-28T10:40:00Z",
+    "application_deadline": null,
+    "work_type": "contract",
+    "payment_status": "unknown",
+    "budget_min": null,
+    "budget_max": null,
+    "budget_currency": null,
+    "location_text": "REMOTE",
+    "remote_status": "remote",
+    "eligible_countries": null,
+    "excluded_countries": null,
+    "ghana_eligibility": "yes",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL"
+    ],
+    "seniority": "mid-senior",
+    "application_method": null,
+    "application_url": null,
+    "hard_filter_result": "review",
+    "filter_results": [
+      {
+        "filter_name": "paid",
+        "outcome": "unknown",
+        "reason": "Compensation is described as competitive, with no amount",
+        "evidence": []
+      },
+      {
+        "filter_name": "remote",
+        "outcome": "pass",
+        "reason": "Remote role",
+        "evidence": []
+      },
+      {
+        "filter_name": "ghana",
+        "outcome": "pass",
+        "reason": "Worldwide or no country restriction",
+        "evidence": []
+      },
+      {
+        "filter_name": "freshness",
+        "outcome": "pass",
+        "reason": "Posted 26h ago, within the 72h window",
+        "evidence": []
+      },
+      {
+        "filter_name": "relevance",
+        "outcome": "pass",
+        "reason": "Matches skills: Python, FastAPI, PostgreSQL",
+        "evidence": []
+      },
+      {
+        "filter_name": "pay_to_apply",
+        "outcome": "pass",
+        "reason": "No application fee mentioned",
+        "evidence": []
+      },
+      {
+        "filter_name": "open_status",
+        "outcome": "pass",
+        "reason": "No sign the role is closed",
+        "evidence": []
+      }
+    ],
+    "ai": {
+      "state": "done",
+      "summary": "Python API Contractor at Orbit Payments. Pay is not stated.",
+      "work_type": "contract",
+      "payment_status": "unknown",
+      "budget_min": null,
+      "budget_max": null,
+      "budget_currency": null,
+      "remote_status": "remote",
+      "ghana_eligibility": "yes",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL"
+      ],
+      "matched_skills": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL"
+      ],
+      "missing_requirements": [],
+      "application_method": null,
+      "application_url": null,
+      "organization": "Orbit Payments",
+      "fit_score": 66,
+      "confidence": 0.6,
+      "risk_flags": [
+        "Payment not stated"
+      ],
+      "evidence": [
+        {
+          "claim": "Pay is not stated",
+          "quote": "Compensation is competitive and discussed after a first call",
+          "field": "description"
+        }
+      ],
+      "recommendation": "review",
+      "reason": "Pay is not stated.",
+      "model_name": "mock-model",
+      "prompt_version": "v1",
+      "evaluated_at": "2026-11-28T10:45:00Z"
+    },
+    "score": {
+      "skill_match": 24,
+      "work_type": 12,
+      "eligibility_clarity": 10,
+      "payment_clarity": 4,
+      "freshness": 6,
+      "seniority_fit": 7,
+      "application_route": 3
+    },
+    "bucket": "possible",
+    "content_hash": "07c605b5c20738e7ec30b7895cb0811fc4ceb4e9822c100caa7f4a0ebb4e08fd",
+    "status": "new",
+    "created_at": "2026-11-28T10:40:00Z",
+    "updated_at": "2026-11-28T10:40:00Z"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000006",
+    "source_id": "hackernews",
+    "source_item_id": "1000006",
+    "source_url": "https://news.ycombinator.com/item?id=1000006",
+    "title": "Workflow Automation Developer",
+    "organization": "Fernwood",
+    "description_text": "Fernwood | Workflow Automation Developer | REMOTE |  | Node, Zapier, APIs\n\nFernwood is a tiny agency that automates back office work for clients. Looking for someone to build integrations with Node and REST APIs. Remote. Email us with examples of automations you have built.",
+    "source_excerpt": "Fernwood is a tiny agency that automates back office work for clients. Looking for someone...",
+    "posted_at": "2026-11-29T09:00:00Z",
+    "discovered_at": "2026-11-29T09:40:00Z",
+    "last_seen_at": "2026-11-29T09:40:00Z",
+    "last_checked_at": "2026-11-29T09:40:00Z",
+    "application_deadline": null,
+    "work_type": "unknown",
+    "payment_status": "unknown",
+    "budget_min": null,
+    "budget_max": null,
+    "budget_currency": null,
+    "location_text": "REMOTE",
+    "remote_status": "remote",
+    "eligible_countries": null,
+    "excluded_countries": null,
+    "ghana_eligibility": "unknown",
+    "skills": [
+      "Node.js",
+      "REST APIs",
+      "Workflow automation"
+    ],
+    "seniority": null,
+    "application_method": null,
+    "application_url": null,
+    "hard_filter_result": "review",
+    "filter_results": [
+      {
+        "filter_name": "paid",
+        "outcome": "unknown",
+        "reason": "No payment information in the post",
+        "evidence": []
+      },
+      {
+        "filter_name": "remote",
+        "outcome": "pass",
+        "reason": "Remote role",
+        "evidence": []
+      },
+      {
+        "filter_name": "ghana",
+        "outcome": "unknown",
+        "reason": "The post does not say which countries are eligible",
+        "evidence": []
+      },
+      {
+        "filter_name": "freshness",
+        "outcome": "pass",
+        "reason": "Posted 3h ago, within the 72h window",
+        "evidence": []
+      },
+      {
+        "filter_name": "relevance",
+        "outcome": "pass",
+        "reason": "Matches skills: Node.js, REST APIs, Workflow automation",
+        "evidence": []
+      },
+      {
+        "filter_name": "pay_to_apply",
+        "outcome": "pass",
+        "reason": "No application fee mentioned",
+        "evidence": []
+      },
+      {
+        "filter_name": "open_status",
+        "outcome": "pass",
+        "reason": "No sign the role is closed",
+        "evidence": []
+      }
+    ],
+    "ai": {
+      "state": "pending",
+      "summary": null,
+      "work_type": "unknown",
+      "payment_status": "unknown",
+      "budget_min": null,
+      "budget_max": null,
+      "budget_currency": null,
+      "remote_status": "unknown",
+      "ghana_eligibility": "unknown",
+      "skills": [],
+      "matched_skills": [],
+      "missing_requirements": [],
+      "application_method": null,
+      "application_url": null,
+      "organization": null,
+      "fit_score": null,
+      "confidence": null,
+      "risk_flags": [],
+      "evidence": [],
+      "recommendation": null,
+      "reason": null,
+      "model_name": null,
+      "prompt_version": null,
+      "evaluated_at": null
+    },
+    "score": null,
+    "bucket": "possible",
+    "content_hash": "526fedb74f3c6aee0d175b07b9e3d20292f1a37bb215060f49e66c5479ea5c68",
+    "status": "new",
+    "created_at": "2026-11-29T09:40:00Z",
+    "updated_at": "2026-11-29T09:40:00Z"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000007",
+    "source_id": "hackernews",
+    "source_item_id": "1000007",
+    "source_url": "https://news.ycombinator.com/item?id=1000007",
+    "title": "Node.js Backend Developer",
+    "organization": "Tallow",
+    "description_text": "Tallow | Node.js Backend Developer | REMOTE (Worldwide) | $35-45/hr | Node, MongoDB\n\nTallow runs a marketplace for artisan goods. We need a Node.js developer on a part-time contract to improve our MongoDB queries and REST API. Worldwide remote. Hourly, paid monthly in USD.",
+    "source_excerpt": "Tallow runs a marketplace for artisan goods. We need a Node.js developer on a part-time co...",
+    "posted_at": "2026-11-28T05:00:00Z",
+    "discovered_at": "2026-11-28T05:40:00Z",
+    "last_seen_at": "2026-11-28T05:40:00Z",
+    "last_checked_at": "2026-11-28T05:40:00Z",
+    "application_deadline": null,
+    "work_type": "part_time",
+    "payment_status": "paid",
+    "budget_min": "35",
+    "budget_max": "45",
+    "budget_currency": "USD",
+    "location_text": "REMOTE (Worldwide)",
+    "remote_status": "remote",
+    "eligible_countries": [
+      "Worldwide"
+    ],
+    "excluded_countries": null,
+    "ghana_eligibility": "yes",
+    "skills": [
+      "Node.js",
+      "MongoDB",
+      "REST APIs"
+    ],
+    "seniority": "mid",
+    "application_method": null,
+    "application_url": "https://tallow.example/jobs",
+    "hard_filter_result": "pass",
+    "filter_results": [
+      {
+        "filter_name": "paid",
+        "outcome": "pass",
+        "reason": "States a rate of $35-45/hr",
+        "evidence": []
+      },
+      {
+        "filter_name": "remote",
+        "outcome": "pass",
+        "reason": "Remote role",
+        "evidence": []
+      },
+      {
+        "filter_name": "ghana",
+        "outcome": "pass",
+        "reason": "Worldwide or no country restriction",
+        "evidence": []
+      },
+      {
+        "filter_name": "freshness",
+        "outcome": "pass",
+        "reason": "Posted 31h ago, within the 72h window",
+        "evidence": []
+      },
+      {
+        "filter_name": "relevance",
+        "outcome": "pass",
+        "reason": "Matches skills: Node.js, MongoDB, REST APIs",
+        "evidence": []
+      },
+      {
+        "filter_name": "pay_to_apply",
+        "outcome": "pass",
+        "reason": "No application fee mentioned",
+        "evidence": []
+      },
+      {
+        "filter_name": "open_status",
+        "outcome": "pass",
+        "reason": "No sign the role is closed",
+        "evidence": []
+      }
+    ],
+    "ai": {
+      "state": "unavailable",
+      "summary": null,
+      "work_type": "unknown",
+      "payment_status": "unknown",
+      "budget_min": null,
+      "budget_max": null,
+      "budget_currency": null,
+      "remote_status": "unknown",
+      "ghana_eligibility": "unknown",
+      "skills": [],
+      "matched_skills": [],
+      "missing_requirements": [],
+      "application_method": null,
+      "application_url": null,
+      "organization": null,
+      "fit_score": null,
+      "confidence": null,
+      "risk_flags": [],
+      "evidence": [],
+      "recommendation": null,
+      "reason": null,
+      "model_name": null,
+      "prompt_version": null,
+      "evaluated_at": null
+    },
+    "score": {
+      "skill_match": 18,
+      "work_type": 10,
+      "eligibility_clarity": 12,
+      "payment_clarity": 10,
+      "freshness": 5,
+      "seniority_fit": 5,
+      "application_route": 3
+    },
+    "bucket": "possible",
+    "content_hash": "ac5ad95d510abbbe632370e3e70dac79c898e487a7db2698aeefc3d902732a8d",
+    "status": "new",
+    "created_at": "2026-11-28T05:40:00Z",
+    "updated_at": "2026-11-28T05:40:00Z"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000008",
+    "source_id": "hackernews",
+    "source_item_id": "1000008",
+    "source_url": "https://news.ycombinator.com/item?id=1000008",
+    "title": "Node.js Engineer",
+    "organization": "Quarry",
+    "description_text": "Quarry | Node.js Engineer | REMOTE (Worldwide) | GBP 45k-60k/yr | Node, TypeScript\n\nQuarry is hiring a full-time Node.js engineer for our infrastructure tooling team. Salary is GBP 45k to 60k per year. Remote from anywhere. Experience with Kubernetes is required.",
+    "source_excerpt": "Quarry is hiring a full-time Node.js engineer for our infrastructure tooling team. Salary ...",
+    "posted_at": "2026-11-27T16:00:00Z",
+    "discovered_at": "2026-11-27T16:40:00Z",
+    "last_seen_at": "2026-11-27T16:40:00Z",
+    "last_checked_at": "2026-11-27T16:40:00Z",
+    "application_deadline": null,
+    "work_type": "full_time",
+    "payment_status": "paid",
+    "budget_min": "45000",
+    "budget_max": "60000",
+    "budget_currency": "GBP",
+    "location_text": "REMOTE (Worldwide)",
+    "remote_status": "remote",
+    "eligible_countries": [
+      "Worldwide"
+    ],
+    "excluded_countries": null,
+    "ghana_eligibility": "yes",
+    "skills": [
+      "Node.js",
+      "TypeScript"
+    ],
+    "seniority": "mid",
+    "application_method": "link",
+    "application_url": "https://quarry.example/careers",
+    "hard_filter_result": "pass",
+    "filter_results": [
+      {
+        "filter_name": "paid",
+        "outcome": "pass",
+        "reason": "States a rate of GBP 45k-60k/yr",
+        "evidence": []
+      },
+      {
+        "filter_name": "remote",
+        "outcome": "pass",
+        "reason": "Remote role",
+        "evidence": []
+      },
+      {
+        "filter_name": "ghana",
+        "outcome": "pass",
+        "reason": "Worldwide or no country restriction",
+        "evidence": []
+      },
+      {
+        "filter_name": "freshness",
+        "outcome": "pass",
+        "reason": "Posted 44h ago, within the 72h window",
+        "evidence": []
+      },
+      {
+        "filter_name": "relevance",
+        "outcome": "pass",
+        "reason": "Matches skills: Node.js, TypeScript",
+        "evidence": []
+      },
+      {
+        "filter_name": "pay_to_apply",
+        "outcome": "pass",
+        "reason": "No application fee mentioned",
+        "evidence": []
+      },
+      {
+        "filter_name": "open_status",
+        "outcome": "pass",
+        "reason": "No sign the role is closed",
+        "evidence": []
+      }
+    ],
+    "ai": {
+      "state": "done",
+      "summary": "Node.js Engineer at Quarry. Salary stated in GBP; Kubernetes is a gap.",
+      "work_type": "full_time",
+      "payment_status": "paid",
+      "budget_min": "45000",
+      "budget_max": "60000",
+      "budget_currency": "GBP",
+      "remote_status": "remote",
+      "ghana_eligibility": "yes",
+      "skills": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "matched_skills": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "missing_requirements": [
+        "Kubernetes experience"
+      ],
+      "application_method": "link",
+      "application_url": "https://quarry.example/careers",
+      "organization": "Quarry",
+      "fit_score": 52,
+      "confidence": 0.9,
+      "risk_flags": [],
+      "evidence": [
+        {
+          "claim": "Salary stated in GBP; Kubernetes is a gap",
+          "quote": "Experience with Kubernetes is required",
+          "field": "description"
+        }
+      ],
+      "recommendation": "skip",
+      "reason": "Salary stated in GBP; Kubernetes is a gap.",
+      "model_name": "mock-model",
+      "prompt_version": "v1",
+      "evaluated_at": "2026-11-27T16:45:00Z"
+    },
+    "score": {
+      "skill_match": 12,
+      "work_type": 6,
+      "eligibility_clarity": 9,
+      "payment_clarity": 12,
+      "freshness": 6,
+      "seniority_fit": 4,
+      "application_route": 3
+    },
+    "bucket": "low",
+    "content_hash": "e3c2685837a02120b3334817d086d2ede2992300c680310afeb9315644d14f21",
+    "status": "dismissed",
+    "created_at": "2026-11-27T16:40:00Z",
+    "updated_at": "2026-11-27T16:40:00Z"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000009",
+    "source_id": "hackernews",
+    "source_item_id": "1000009",
+    "source_url": "https://news.ycombinator.com/item?id=1000009",
+    "title": "Frontend Developer",
+    "organization": "Wren Studio",
+    "description_text": "Wren Studio | Frontend Developer | REMOTE | $30/hr | React, CSS\n\nWren Studio is a design studio. We need a React developer for short client projects at 30 dollars an hour. Remote. Reach out by email with your portfolio.",
+    "source_excerpt": "Wren Studio is a design studio. We need a React developer for short client projects at 30 ...",
+    "posted_at": "2026-11-27T08:00:00Z",
+    "discovered_at": "2026-11-27T08:40:00Z",
+    "last_seen_at": "2026-11-27T08:40:00Z",
+    "last_checked_at": "2026-11-27T08:40:00Z",
+    "application_deadline": null,
+    "work_type": "freelance",
+    "payment_status": "paid",
+    "budget_min": "30",
+    "budget_max": "30",
+    "budget_currency": "USD",
+    "location_text": "REMOTE",
+    "remote_status": "remote",
+    "eligible_countries": null,
+    "excluded_countries": null,
+    "ghana_eligibility": "yes",
+    "skills": [
+      "React"
+    ],
+    "seniority": null,
+    "application_method": null,
+    "application_url": null,
+    "hard_filter_result": "pass",
+    "filter_results": [
+      {
+        "filter_name": "paid",
+        "outcome": "pass",
+        "reason": "States a rate of $30/hr",
+        "evidence": []
+      },
+      {
+        "filter_name": "remote",
+        "outcome": "pass",
+        "reason": "Remote role",
+        "evidence": []
+      },
+      {
+        "filter_name": "ghana",
+        "outcome": "pass",
+        "reason": "Worldwide or no country restriction",
+        "evidence": []
+      },
+      {
+        "filter_name": "freshness",
+        "outcome": "pass",
+        "reason": "Posted 52h ago, within the 72h window",
+        "evidence": []
+      },
+      {
+        "filter_name": "relevance",
+        "outcome": "pass",
+        "reason": "Matches skills: React",
+        "evidence": []
+      },
+      {
+        "filter_name": "pay_to_apply",
+        "outcome": "pass",
+        "reason": "No application fee mentioned",
+        "evidence": []
+      },
+      {
+        "filter_name": "open_status",
+        "outcome": "pass",
+        "reason": "No sign the role is closed",
+        "evidence": []
+      }
+    ],
+    "ai": {
+      "state": "failed",
+      "summary": null,
+      "work_type": "unknown",
+      "payment_status": "unknown",
+      "budget_min": null,
+      "budget_max": null,
+      "budget_currency": null,
+      "remote_status": "unknown",
+      "ghana_eligibility": "unknown",
+      "skills": [],
+      "matched_skills": [],
+      "missing_requirements": [],
+      "application_method": null,
+      "application_url": null,
+      "organization": null,
+      "fit_score": null,
+      "confidence": null,
+      "risk_flags": [],
+      "evidence": [],
+      "recommendation": null,
+      "reason": null,
+      "model_name": null,
+      "prompt_version": null,
+      "evaluated_at": null
+    },
+    "score": {
+      "skill_match": 10,
+      "work_type": 5,
+      "eligibility_clarity": 8,
+      "payment_clarity": 8,
+      "freshness": 4,
+      "seniority_fit": 3,
+      "application_route": 3
+    },
+    "bucket": "low",
+    "content_hash": "3a2c5b9b532a5b89b0c432e5a2e20e00ed1a8ae689f0c684b804cbe5bd1e8f78",
+    "status": "new",
+    "created_at": "2026-11-27T08:40:00Z",
+    "updated_at": "2026-11-27T08:40:00Z"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000010",
+    "source_id": "hackernews",
+    "source_item_id": "1000010",
+    "source_url": "https://news.ycombinator.com/item?id=1000010",
+    "title": "Bug Bounty: Open Source Dashboard",
+    "organization": "Kestrel",
+    "description_text": "Kestrel | Bug Bounty: Open Source Dashboard | REMOTE (Worldwide) | $500-1500 per fix | TypeScript, React\n\nKestrel maintains an open source monitoring dashboard. We pay bounties of 500 to 1500 dollars for accepted fixes to issues labeled bounty. Anyone can claim an issue. Written in TypeScript and React.",
+    "source_excerpt": "Kestrel maintains an open source monitoring dashboard. We pay bounties of 500 to 1500 doll...",
+    "posted_at": "2026-11-27T00:00:00Z",
+    "discovered_at": "2026-11-27T00:40:00Z",
+    "last_seen_at": "2026-11-27T00:40:00Z",
+    "last_checked_at": "2026-11-27T00:40:00Z",
+    "application_deadline": null,
+    "work_type": "bounty",
+    "payment_status": "paid",
+    "budget_min": "500",
+    "budget_max": "1500",
+    "budget_currency": "USD",
+    "location_text": "REMOTE (Worldwide)",
+    "remote_status": "remote",
+    "eligible_countries": [
+      "Worldwide"
+    ],
+    "excluded_countries": null,
+    "ghana_eligibility": "yes",
+    "skills": [
+      "TypeScript",
+      "React"
+    ],
+    "seniority": "any",
+    "application_method": "link",
+    "application_url": "https://github.com/kestrel-example/dashboard/issues",
+    "hard_filter_result": "pass",
+    "filter_results": [
+      {
+        "filter_name": "paid",
+        "outcome": "pass",
+        "reason": "States a rate of $500-1500 per fix",
+        "evidence": []
+      },
+      {
+        "filter_name": "remote",
+        "outcome": "pass",
+        "reason": "Remote role",
+        "evidence": []
+      },
+      {
+        "filter_name": "ghana",
+        "outcome": "pass",
+        "reason": "Worldwide or no country restriction",
+        "evidence": []
+      },
+      {
+        "filter_name": "freshness",
+        "outcome": "pass",
+        "reason": "Posted 60h ago, within the 72h window",
+        "evidence": []
+      },
+      {
+        "filter_name": "relevance",
+        "outcome": "pass",
+        "reason": "Matches skills: TypeScript, React",
+        "evidence": []
+      },
+      {
+        "filter_name": "pay_to_apply",
+        "outcome": "pass",
+        "reason": "No application fee mentioned",
+        "evidence": []
+      },
+      {
+        "filter_name": "open_status",
+        "outcome": "pass",
+        "reason": "No sign the role is closed",
+        "evidence": []
+      }
+    ],
+    "ai": {
+      "state": "done",
+      "summary": "Bug Bounty: Open Source Dashboard at Kestrel. Open to anyone; paid per accepted fix.",
+      "work_type": "bounty",
+      "payment_status": "paid",
+      "budget_min": "500",
+      "budget_max": "1500",
+      "budget_currency": "USD",
+      "remote_status": "remote",
+      "ghana_eligibility": "yes",
+      "skills": [
+        "TypeScript",
+        "React"
+      ],
+      "matched_skills": [
+        "TypeScript",
+        "React"
+      ],
+      "missing_requirements": [],
+      "application_method": "link",
+      "application_url": "https://github.com/kestrel-example/dashboard/issues",
+      "organization": "Kestrel",
+      "fit_score": 47,
+      "confidence": 0.9,
+      "risk_flags": [],
+      "evidence": [
+        {
+          "claim": "Open to anyone; paid per accepted fix",
+          "quote": "Anyone can claim an issue",
+          "field": "description"
+        }
+      ],
+      "recommendation": "skip",
+      "reason": "Open to anyone; paid per accepted fix.",
+      "model_name": "mock-model",
+      "prompt_version": "v1",
+      "evaluated_at": "2026-11-27T00:45:00Z"
+    },
+    "score": {
+      "skill_match": 14,
+      "work_type": 4,
+      "eligibility_clarity": 10,
+      "payment_clarity": 8,
+      "freshness": 5,
+      "seniority_fit": 3,
+      "application_route": 3
+    },
+    "bucket": "low",
+    "content_hash": "4909aec519beeb7f40c2671839d25f93489c856d6fc07f83e18126924595928a",
+    "status": "new",
+    "created_at": "2026-11-27T00:40:00Z",
+    "updated_at": "2026-11-27T00:40:00Z"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000011",
+    "source_id": "hackernews",
+    "source_item_id": "1000011",
+    "source_url": "https://news.ycombinator.com/item?id=1000011",
+    "title": "Full-stack Developer (Equity Only)",
+    "organization": "Moss",
+    "description_text": "Moss | Full-stack Developer (Equity Only) | REMOTE | Equity | Next.js, Node, Postgres\n\nMoss is a pre-seed startup. We are looking for a full-stack cofounder-type developer. This role is unpaid for now, with equity only. Remote, any timezone.",
+    "source_excerpt": "Moss is a pre-seed startup. We are looking for a full-stack cofounder-type developer. This...",
+    "posted_at": "2026-11-28T18:00:00Z",
+    "discovered_at": "2026-11-28T18:40:00Z",
+    "last_seen_at": "2026-11-28T18:40:00Z",
+    "last_checked_at": "2026-11-28T18:40:00Z",
+    "application_deadline": null,
+    "work_type": "full_time",
+    "payment_status": "unpaid",
+    "budget_min": null,
+    "budget_max": null,
+    "budget_currency": null,
+    "location_text": "REMOTE",
+    "remote_status": "remote",
+    "eligible_countries": null,
+    "excluded_countries": null,
+    "ghana_eligibility": "yes",
+    "skills": [
+      "Next.js",
+      "Node.js",
+      "PostgreSQL"
+    ],
+    "seniority": "mid",
+    "application_method": null,
+    "application_url": null,
+    "hard_filter_result": "fail",
+    "filter_results": [
+      {
+        "filter_name": "paid",
+        "outcome": "fail",
+        "reason": "Unpaid, equity only",
+        "evidence": []
+      },
+      {
+        "filter_name": "remote",
+        "outcome": "pass",
+        "reason": "Remote role",
+        "evidence": []
+      },
+      {
+        "filter_name": "ghana",
+        "outcome": "pass",
+        "reason": "Worldwide or no country restriction",
+        "evidence": []
+      },
+      {
+        "filter_name": "freshness",
+        "outcome": "pass",
+        "reason": "Posted 18h ago, within the 72h window",
+        "evidence": []
+      },
+      {
+        "filter_name": "relevance",
+        "outcome": "pass",
+        "reason": "Matches skills: Next.js, Node.js, PostgreSQL",
+        "evidence": []
+      },
+      {
+        "filter_name": "pay_to_apply",
+        "outcome": "pass",
+        "reason": "No application fee mentioned",
+        "evidence": []
+      },
+      {
+        "filter_name": "open_status",
+        "outcome": "pass",
+        "reason": "No sign the role is closed",
+        "evidence": []
+      }
+    ],
+    "ai": {
+      "state": "done",
+      "summary": "Full-stack Developer (Equity Only) at Moss. Equity only, no pay.",
+      "work_type": "full_time",
+      "payment_status": "unpaid",
+      "budget_min": null,
+      "budget_max": null,
+      "budget_currency": null,
+      "remote_status": "remote",
+      "ghana_eligibility": "yes",
+      "skills": [
+        "Next.js",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "matched_skills": [
+        "Next.js",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "missing_requirements": [],
+      "application_method": null,
+      "application_url": null,
+      "organization": "Moss",
+      "fit_score": 30,
+      "confidence": 0.9,
+      "risk_flags": [
+        "Unpaid work"
+      ],
+      "evidence": [
+        {
+          "claim": "Equity only, no pay",
+          "quote": "This role is unpaid for now, with equity only",
+          "field": "description"
+        }
+      ],
+      "recommendation": "skip",
+      "reason": "Equity only, no pay.",
+      "model_name": "mock-model",
+      "prompt_version": "v1",
+      "evaluated_at": "2026-11-28T18:45:00Z"
+    },
+    "score": {
+      "skill_match": 12,
+      "work_type": 4,
+      "eligibility_clarity": 6,
+      "payment_clarity": 0,
+      "freshness": 4,
+      "seniority_fit": 2,
+      "application_route": 2
+    },
+    "bucket": "excluded",
+    "content_hash": "9b8787a13d719297d7e1c3fd21e7f6d424e0e4ab937f0c4cbdf8791476731943",
+    "status": "new",
+    "created_at": "2026-11-28T18:40:00Z",
+    "updated_at": "2026-11-28T18:40:00Z"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000012",
+    "source_id": "hackernews",
+    "source_item_id": "1000012",
+    "source_url": "https://news.ycombinator.com/item?id=1000012",
+    "title": "Backend Developer",
+    "organization": "Harbor & Co",
+    "description_text": "Harbor & Co | Backend Developer | ONSITE (New York, NY) | $90-110/hr | Python, Django\n\nHarbor & Co needs a Python developer on site in New York three days a week. US work authorization is required. Rate is 90 to 110 dollars an hour.",
+    "source_excerpt": "Harbor & Co needs a Python developer on site in New York three days a week. US work author...",
+    "posted_at": "2026-11-27T22:00:00Z",
+    "discovered_at": "2026-11-27T22:40:00Z",
+    "last_seen_at": "2026-11-27T22:40:00Z",
+    "last_checked_at": "2026-11-27T22:40:00Z",
+    "application_deadline": null,
+    "work_type": "contract",
+    "payment_status": "paid",
+    "budget_min": "90",
+    "budget_max": "110",
+    "budget_currency": "USD",
+    "location_text": "Onsite (New York, Ny)",
+    "remote_status": "onsite",
+    "eligible_countries": null,
+    "excluded_countries": [
+      "Ghana"
+    ],
+    "ghana_eligibility": "no",
+    "skills": [
+      "Python"
+    ],
+    "seniority": "senior",
+    "application_method": null,
+    "application_url": null,
+    "hard_filter_result": "fail",
+    "filter_results": [
+      {
+        "filter_name": "paid",
+        "outcome": "pass",
+        "reason": "States a rate of $90-110/hr",
+        "evidence": []
+      },
+      {
+        "filter_name": "remote",
+        "outcome": "fail",
+        "reason": "On site in New York",
+        "evidence": []
+      },
+      {
+        "filter_name": "ghana",
+        "outcome": "fail",
+        "reason": "Requires US work authorization",
+        "evidence": []
+      },
+      {
+        "filter_name": "freshness",
+        "outcome": "pass",
+        "reason": "Posted 38h ago, within the 72h window",
+        "evidence": []
+      },
+      {
+        "filter_name": "relevance",
+        "outcome": "pass",
+        "reason": "Matches skills: Python",
+        "evidence": []
+      },
+      {
+        "filter_name": "pay_to_apply",
+        "outcome": "pass",
+        "reason": "No application fee mentioned",
+        "evidence": []
+      },
+      {
+        "filter_name": "open_status",
+        "outcome": "pass",
+        "reason": "No sign the role is closed",
+        "evidence": []
+      }
+    ],
+    "ai": {
+      "state": "pending",
+      "summary": null,
+      "work_type": "unknown",
+      "payment_status": "unknown",
+      "budget_min": null,
+      "budget_max": null,
+      "budget_currency": null,
+      "remote_status": "unknown",
+      "ghana_eligibility": "unknown",
+      "skills": [],
+      "matched_skills": [],
+      "missing_requirements": [],
+      "application_method": null,
+      "application_url": null,
+      "organization": null,
+      "fit_score": null,
+      "confidence": null,
+      "risk_flags": [],
+      "evidence": [],
+      "recommendation": null,
+      "reason": null,
+      "model_name": null,
+      "prompt_version": null,
+      "evaluated_at": null
+    },
+    "score": {
+      "skill_match": 8,
+      "work_type": 6,
+      "eligibility_clarity": 0,
+      "payment_clarity": 5,
+      "freshness": 2,
+      "seniority_fit": 1,
+      "application_route": 0
+    },
+    "bucket": "excluded",
+    "content_hash": "3d63f2e6d419b0c20e8020e3c337381c16912273194d8c240bceb5432075556a",
+    "status": "new",
+    "created_at": "2026-11-27T22:40:00Z",
+    "updated_at": "2026-11-27T22:40:00Z"
+  }
+]

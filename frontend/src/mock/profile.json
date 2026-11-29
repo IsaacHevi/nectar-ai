@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "base_country": "Ghana",
+  "remote_only": true,
+  "allow_hybrid": false,
+  "availability": "full-time",
+  "portfolio_url": "https://isaachevi.vercel.app/",
+  "skills": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Python",
+    "FastAPI",
+    "PostgreSQL",
+    "MongoDB",
+    "REST APIs",
+    "LLM integrations",
+    "AI agents",
+    "Workflow automation"
+  ],
+  "seniority": null,
+  "opportunity_types": [
+    "freelance",
+    "contract",
+    "part_time",
+    "full_time",
+    "bounty"
+  ],
+  "min_budget": null,
+  "excluded_countries": [],
+  "preferred_timezones": [],
+  "freshness_hours": 72,
+  "strong_threshold": 80,
+  "possible_threshold": 60
+}
