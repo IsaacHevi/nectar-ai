@@ -1,0 +1,4 @@
+.env
+nectar.db
+.venv
+__pycache__
