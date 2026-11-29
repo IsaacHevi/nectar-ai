@@ -1,6 +1,11 @@
 # Freelance Opportunity Hunter AI Agent
 ## Build specification, product requirements, architecture, and implementation roadmap
 
+
+osascript \
+ -e 'tell application "Terminal" to do script "cd /Users/isaachevi/Desktop/nectar-ai/backend && source .venv/bin/activate && uvicorn app.main:app --host 127.0.0.1 --port 8000"' \
+ -e 'tell application "Terminal" to do script "cd /Users/isaachevi/Desktop/nectar-ai/frontend && npm run dev"'
+
 **Document purpose:** Give this specification to a coding agent so it can build the application from an empty repository.
 
 **Product:** A private, single-user web application that finds real, already-published paid remote software-development opportunities; checks whether a developer based in Ghana can apply; ranks suitable opportunities; and prepares tailored application materials for the user to review.
