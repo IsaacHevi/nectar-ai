@@ -41,3 +41,10 @@ export function ghanaLabel(g: GhanaEligibility): string {
 export function errorMessage(e: unknown): string {
   return e instanceof Error ? e.message : "Something went wrong.";
 }
+
+export function formatDate(iso: string | null | undefined): string {
+  if (!iso) return UNKNOWN;
+  const t = Date.parse(iso);
+  if (Number.isNaN(t)) return UNKNOWN;
+  return new Date(t).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" });
+}
