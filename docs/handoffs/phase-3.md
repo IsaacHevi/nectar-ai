@@ -47,4 +47,4 @@ backend/app/filtering/relevance.py:49:def _skill_terms(skill: str) -> list[str]:
 backend/app/filtering/relevance.py:54:def check(opp: Opportunity, profile: UserProfile, now: datetime) -> FilterResult:
 
 ## Run tests
-cd ~/nectar-ai/backend && source .venv/bin/activate && pytest
+cd /Users/isaachevi/Desktop/nectar-ai/backend && source .venv/bin/activate && pytest

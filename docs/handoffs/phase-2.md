@@ -26,4 +26,4 @@ backend/app/normalization/urls.py:14:def canonicalize_url(url: str) -> str:
 backend/app/normalization/hashing.py:7:def make_content_hash(text: str) -> str:
 
 ## Run tests
-cd ~/nectar-ai/backend && source .venv/bin/activate && pytest
+cd /Users/isaachevi/Desktop/nectar-ai/backend && source .venv/bin/activate && pytest
